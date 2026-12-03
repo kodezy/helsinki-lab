@@ -24,7 +24,7 @@ The repository root holds documentation and ignore rules only. Application code 
 | `partN/<app>` | One exercise app: dependencies, build, and runtime. |
 | Root | Docs and `.gitignore` only. |
 
-Do not add `README.md` (or other repo docs) under `part0/` or `partN/`. The course submission layout is folders plus exercise content only; documentation for the repo lives at the root.
+Preference: no `README.md` under `part0/` or `partN/`; repo documentation lives at the root.
 
 Do not place multiple parts in one app folder or merge unrelated exercises into a single project.
 
@@ -32,7 +32,7 @@ Do not place multiple parts in one app folder or merge unrelated exercises into 
 
 Each app manages its own dependencies. Allowed libraries are those appropriate to the course part and the exercise. Avoid pulling in tools or patterns from later parts early.
 
-The repository does not use a root workspace, shared `src/`, or cross-part imports.
+No root workspace, shared `src/`, or cross-part imports.
 
 ## Verification
 
